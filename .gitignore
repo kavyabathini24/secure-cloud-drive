@@ -1,0 +1,1 @@
+__pycache__/\n*.py[cod]\nvenv/\n.venv/\n.env\ninstance/\n*.db\n*.pem\n
