@@ -1,0 +1,286 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+:root {
+    --bg: #080e1b;
+    --panel: #121d30;
+    --line: #293950;
+    --txt: #edf4ff;
+    --muted: #93a5bf;
+    --green: #3cdbb4;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: radial-gradient(circle at 80% 0, #18344a, transparent 35%), var(--bg);
+    color: var(--txt);
+    font-family: Inter, Arial, sans-serif;
+    min-height: 100vh;
+}
+
+nav {
+    height: 70px;
+    border-bottom: 1px solid var(--line);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 max(calc((100% - 1050px)/2), 22px);
+}
+
+nav a {
+    color: var(--green);
+    text-decoration: none;
+}
+
+.brand {
+    font-size: 18px;
+    font-weight: 800;
+    color: var(--txt);
+}
+
+nav span {
+    font-size: 13px;
+    color: var(--muted);
+}
+
+main {
+    max-width: 1050px;
+    margin: 40px auto;
+    padding: 0 22px;
+}
+
+footer {
+    text-align: center;
+    padding: 30px;
+    color: #657791;
+    font-size: 11px;
+}
+
+.auth {
+    max-width: 420px;
+    margin: 65px auto;
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    padding: 36px;
+}
+
+.emoji {
+    font-size: 34px;
+}
+
+small {
+    color: var(--green);
+    letter-spacing: 1px;
+}
+
+.auth h1, header h1 {
+    font-size: 29px;
+    margin: 12px 0;
+}
+
+.auth p, header p, .panel p {
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+label {
+    display: block;
+    margin: 20px 0 8px;
+    font-size: 12px;
+}
+
+input {
+    background: #0a1425;
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    padding: 13px;
+    color: var(--txt);
+    width: 100%;
+}
+
+button {
+    background: var(--green);
+    color: #06251e;
+    border: 0;
+    border-radius: 8px;
+    padding: 13px 18px;
+    font-weight: 800;
+    cursor: pointer;
+    margin-top: 18px;
+}
+
+.auth button {
+    width: 100%;
+}
+
+.switch {
+    text-align: center;
+    margin-top: 24px;
+}
+
+.switch a, td a {
+    color: var(--green);
+    text-decoration: none;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.biglock {
+    font-size: 48px;
+    background: #153c3a;
+    padding: 18px;
+    border-radius: 15px;
+}
+
+.features {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 14px;
+    margin-bottom: 18px;
+}
+
+.features article, .panel {
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 20px;
+}
+
+.features article {
+    display: grid;
+    gap: 8px;
+}
+
+.features b {
+    font-size: 13px;
+}
+
+.features small, .panel > small {
+    font-size: 11px;
+    color: var(--muted);
+}
+
+.panel {
+    margin: 16px 0;
+}
+
+.panel form:not(.inline) {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.panel form input {
+    flex: 1;
+    min-width: 200px;
+}
+
+.panel h2 {
+    font-size: 18px;
+}
+
+.panel h2 em {
+    float: right;
+    color: var(--green);
+    font-size: 11px;
+    font-style: normal;
+}
+
+.scroll {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 12px;
+    margin-top: 15px;
+}
+
+th, td {
+    text-align: left;
+    padding: 13px 10px;
+    border-bottom: 1px solid var(--line);
+}
+
+th {
+    color: var(--muted);
+}
+
+.tag {
+    background: #123a32;
+    color: var(--green);
+    padding: 5px 8px;
+    border-radius: 20px;
+}
+
+.inline {
+    display: inline;
+}
+
+.inline button {
+    margin: 0 0 0 10px;
+    padding: 0;
+    background: none;
+    color: #ff8998;
+    font-size: 12px;
+}
+
+.empty {
+    text-align: center;
+    padding: 30px;
+    color: var(--muted);
+}
+
+.alert {
+    padding: 12px;
+    border-radius: 8px;
+    margin-bottom: 14px;
+    font-size: 13px;
+}
+
+.success {
+    background: #123a32;
+    color: #9af1d9;
+}
+
+.error {
+    background: #47202a;
+    color: #ffb5c0;
+}
+
+@media(max-width: 650px) {
+    .features {
+        grid-template-columns: 1fr;
+    }
+
+    header {
+        align-items: flex-start;
+    }
+
+    .biglock {
+        font-size: 30px;
+        padding: 12px;
+    }
+
+    .auth {
+        padding: 25px;
+        margin: 35px auto;
+    }
+
+    nav {
+        padding: 0 16px;
+    }
+}
